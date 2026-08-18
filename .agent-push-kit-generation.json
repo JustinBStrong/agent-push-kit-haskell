@@ -1,0 +1,14 @@
+{
+  "apiVersion": "0.1.0",
+  "generatorVersion": "7.24.0",
+  "id": "haskell",
+  "language": "Haskell",
+  "generator": "haskell-http-client",
+  "stability": "stable",
+  "repository": "JustinBStrong/agent-push-kit-haskell",
+  "properties": {
+    "packageName": "agent-push-kit",
+    "packageVersion": "0.1.0",
+    "licenseName": "MIT"
+  }
+}
